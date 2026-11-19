@@ -7,7 +7,7 @@
 let
   inherit (lib.options) mkEnableOption;
   inherit (lib.modules) mkIf;
-in 
+in
 {
   options = {
     snow.debugging = mkEnableOption "neovim debugging";
@@ -34,6 +34,19 @@ in
       dap-view = {
         enable = true;
         settings = {
+          winbar = {
+            sections = [
+              "watches"
+              "scopes"
+              "exceptions"
+              "breakpoints"
+              "threads"
+              "repl"
+              "console"
+              "sessions"
+            ];
+          };
+
           icons = {
             collapsed = " ";
             disabled = "";
