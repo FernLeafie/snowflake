@@ -73,6 +73,9 @@
       jf = "jj git fetch";
       jp = "jj git push";
 
+      # The NeoVim autisms
+      ":q" = "exit";
+
     };
     interactiveShellInit = ''
       set -g fish_greeting

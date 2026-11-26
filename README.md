@@ -28,6 +28,7 @@ A somewhat simple Nix Flake using [Niri](https://github.com/niri-wm/niri) and [N
 ### Misc
 
 - **Dionysus**: A Custom Built Media Box ^
+- **Hestia**: A Kitchen Tablet for Checking Recipes and Other Tasks ^ 
 
 ^ Reserved Hostname
 
