@@ -19,16 +19,6 @@
   ];
 
   programs = {
-    lazygit = {
-      enable = true;
-      settings = {
-        git.diffRenderers = [
-          {
-            command = "${pkgs.delta}/bin/delta --dark --paging=never --line-numbers --hyperlinks --hyperlinks-file-link-format='lazygit-edit://{path}:{line}'";
-          }
-        ];
-      };
-    };
     delta = {
       enable = true;
       enableGitIntegration = true;
