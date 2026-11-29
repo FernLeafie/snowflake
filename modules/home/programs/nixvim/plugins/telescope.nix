@@ -111,7 +111,7 @@
       mode = [ "n" ];
       key = "<leader>gi";
       action.__raw = "require('telescope.builtin').lsp_implementations";
-      options.desc = "Go to implementatation";
+      options.desc = "Go to implementation";
     }
     {
       mode = [ "n" ];

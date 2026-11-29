@@ -25,14 +25,14 @@
     ./statusline.nix
     ./tabline.nix
     ./telescope.nix
-    ./themeing.nix
+    ./theming.nix
     # utils;
     ./code-runner.nix
     ./colouriser.nix
     ./folding.nix
     ./harpoon.nix
     ./treesitter-context.nix
-    ./whick-key.nix
+    ./which-key.nix
     # syntax
     ./treesitter.nix
   ];

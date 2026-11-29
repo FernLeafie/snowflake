@@ -10,7 +10,7 @@
       enable = true;
     };
     fish.functions.hyfetch = {
-      description = "Hyfetch with custom logos and themeing";
+      description = "Hyfetch with custom logos and theming";
       body = ''
         argparse -i 'd/distro=&' 't/theme=&' 'f/flag=&' -- $argv
         if set -ql _flag_f; and set -ql _flag_t

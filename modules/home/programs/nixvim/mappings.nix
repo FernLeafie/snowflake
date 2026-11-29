@@ -31,7 +31,7 @@
       mode = [ "x" ];
       key = "<leader>p";
       action = "'_dP";
-      options.desc = "Paste while perserving clipboard";
+      options.desc = "Paste while preserving clipboard";
     }
     # Replace word under cursor across the entire buffer
     {

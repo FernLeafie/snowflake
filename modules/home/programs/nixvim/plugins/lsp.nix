@@ -52,7 +52,7 @@
       mode = [ "n" ];
       key = "<leader>gs";
       action.__raw = "vim.lsp.buf.rename";
-      options.desc = "Rename variable across workspace, concider :wa";
+      options.desc = "Rename variable across workspace, consider :wa";
     }
     {
       mode = [ "n" ];

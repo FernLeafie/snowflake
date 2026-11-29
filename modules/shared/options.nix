@@ -74,7 +74,7 @@ in
         enable = mkEnableOption "Enable Steam" // {
           default = cfg.gaming.enable;
         };
-        millennium.enable = mkEnableOption "Enable Millenium Steam Client" // {
+        millennium.enable = mkEnableOption "Enable Millennium Steam Client" // {
           default = cfg.gaming.steam.enable;
         };
       };
@@ -127,11 +127,11 @@ in
       enable = mkEnableOption "Enable development tooling";
 
       c.enable = mkEnableOption "Enable C tooling" // {
-        defualt = cfg.tooling.enable;
+        default = cfg.tooling.enable;
       };
 
       c-sharp.enable = mkEnableOption "Enable C# tooling" // {
-        defualt = cfg.tooling.enable;
+        default = cfg.tooling.enable;
       };
 
       java.enable = mkEnableOption "Enable Java tooling" // {
@@ -166,7 +166,7 @@ in
         default = cfg.services.enable;
       };
 
-      tandoor.enable = mkEnableOption "Enable Tandoor Recipies" // {
+      tandoor.enable = mkEnableOption "Enable Tandoor Recipes" // {
         default = cfg.services.enable;
       };
     };

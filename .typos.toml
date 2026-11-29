@@ -1,0 +1,20 @@
+[default]
+extend-ignore-re = [
+  # specifically for osu lazer
+  "[Ll]azer",
+
+  # weird package names lol
+  "kdegraphics-thumbnailers",
+
+  # Ignore lines that end with `# spellchecker:disable-line`
+  "(?Rm)^.*(#|//)\\s*spellchecker:disable-line$",
+  # Ignore the line after `# spellchecker:ignore-next-line`:
+  "(#|//)\\s*spellchecker:ignore-next-line\\n.*",
+  # Ignore blocks between `# spellchecker:off` and `# spellchecker:on`
+  "(?s)(#|//)\\s*spellchecker:off.*?\\n\\s*(#|//)\\s*spellchecker:on",
+]
+
+extend-ignore-words-re = [
+    # words with length <= 4 chars are likely noise
+    "^[a-zA-Z]{1,4}$",
+]

@@ -26,7 +26,7 @@ in
       enable = true;
       autoscroll.enable = true;
       settings = {
-        mimimizeToTray = true;
+        minimizeToTray = true;
         disableMinSize = true;
         nativeTitleBar = true;
         arRPC = true;
