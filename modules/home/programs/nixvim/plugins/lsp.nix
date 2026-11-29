@@ -18,6 +18,10 @@
   };
 
   lsp.servers = {
+    typos_lsp = {
+      enable = true;
+      # config.init_options.config = "${./lsp-config/typos.toml}";
+    };
     harper_ls = {
       enable = true;
       config = {
