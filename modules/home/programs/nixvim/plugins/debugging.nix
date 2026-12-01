@@ -46,7 +46,9 @@ in
               "sessions"
             ];
           };
-
+          windows = {
+            size = 0.20;
+          };
           icons = {
             collapsed = " ";
             disabled = "";
@@ -67,6 +69,10 @@ in
           help = {
             border = "rounded";
           };
+          hover = {
+            border = "rounded";
+          };
+          auto_toggle = true;
         };
       };
     };
@@ -76,6 +82,24 @@ in
         key = "<leader>dv";
         action = "<Cmd>DapViewToggle<CR>";
         options.desc = "Debug view";
+      }
+      {
+        mode = [ "n" ];
+        key = "<leader>dn";
+        action = "<Cmd>DapNew<CR>";
+        options.desc = "New debug session";
+      }
+      {
+        mode = [ "n" ];
+        key = "<leader>dk";
+        action = "<Cmd>DapViewHover<CR>";
+        options.desc = "Debugging hover";
+      }
+      {
+        mode = [ "n" ];
+        key = "<leader>dh";
+        action = "<Cmd>DapVeiwVirtualTextToggle<CR>";
+        options.desc = "Toggle debug hints";
       }
       {
         mode = [ "n" ];
@@ -91,9 +115,9 @@ in
       }
       {
         mode = [ "n" ];
-        key = "<leader>dx";
+        key = "<leader>dt";
         action = "<Cmd>DapTerminate<CR>";
-        options.desc = "Debug terminate";
+        options.desc = "Terminate debug session";
       }
       {
         mode = [ "n" ];
