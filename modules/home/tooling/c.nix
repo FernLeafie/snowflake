@@ -15,15 +15,33 @@ in
       clang
       man-pages
       man-pages-posix
+      gnumake
+      cmake
     ];
     programs.nixvim = {
       lsp.servers.clangd.enable = true;
       plugins = {
-        code-runner-nvim.settings.filetype.c = [
-          "cd $dir &&"
-          "${getExe pkgs.clang} $fileName -o /tmp/$fileNameWithoutExt &&"
-          "/tmp/$fileNameWithoutExt"
-        ];
+        code-runner-nvim.settings = {
+          filetype.c = [
+            "cd $dir &&"
+            "${getExe pkgs.clang} $fileName -o /tmp/$fileNameWithoutExt &&"
+            "/tmp/$fileNameWithoutExt"
+          ];
+          root_markers = [
+            [
+              "Makefile"
+              "make run"
+            ]
+            [
+              "makefile"
+              "make run"
+            ]
+            [
+              "CMakeLists.txt"
+              "cmake -B build && cmake --build build"
+            ]
+          ];
+        };
         conform-nvim.settings.formatters_by_ft.c = [
           "clang-format"
         ];
