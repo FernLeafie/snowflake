@@ -250,6 +250,12 @@ in
         action.spawn-sh = "noctalia msg media stop";
       };
 
+      # Cursed shell be upon ye
+      "Mod+P" = {
+        action.spawn-sh = "${pkgs.v4l-utils}/bin/v4l2-ctl -c privacy=$((1 ^ $(${pkgs.v4l-utils}/bin/v4l2-ctl -C privacy | grep -o [0-9]))); noctalia msg mic-mute";
+        hotkey-overlay.title = "Toggle mic and camera";
+      };
+
       "Mod+Q".action.close-window = { };
 
       "Mod+Left".action.focus-column-left = { };
