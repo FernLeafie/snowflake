@@ -62,6 +62,7 @@ in
       # ];
 
       plugins = {
+        betterYouTubeEmbeds.enable = true;
         biggerStreamPreview.enable = true;
         callTimer.enable = true;
         clearUrls.enable = true;
@@ -70,7 +71,6 @@ in
         fakeNitro.enable = true;
         fakeProfileThemes.enable = true;
         fixCodeblockGap.enable = true;
-        fixYoutubeEmbeds.enable = true;
         # friendsSince.enable = true; # seemingly a removed plugin
         gameActivityToggle.enable = true;
         gifPaste.enable = true;
@@ -126,11 +126,11 @@ in
             }
             {
               find = "://instagram.com/";
-              replace = "://vxinstagram.com/";
+              replace = "://oginstagram.com/";
             }
             {
               find = "://www.instagram.com/";
-              replace = "://vxinstagram.com/";
+              replace = "://oginstagram.com/";
             }
             {
               find = "://reddit.com/";
@@ -164,7 +164,6 @@ in
         voiceDownload.enable = true;
         voiceMessages.enable = true;
         volumeBooster.enable = true;
-        youtubeAdblock.enable = true;
       };
     };
   };
