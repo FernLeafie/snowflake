@@ -55,7 +55,7 @@
         {
           key = "│ {#34}{icon} distro   {#keys}│";
           type = "os";
-          format = "{name} {arch}";
+          format = "{name} {?codename}{codename} {?}{arch}";
         }
         {
           key = "│ {#35} kernel   {#keys}│";
