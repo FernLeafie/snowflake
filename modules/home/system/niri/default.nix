@@ -62,7 +62,7 @@ in
         focus-at-startup = true;
         mode = {
           height = 1440;
-          refresh = 179.960;
+          refresh = 359.979;
           width = 2560;
         };
       };
@@ -77,6 +77,10 @@ in
           refresh = 165.000;
           width = 2560;
         };
+      };
+      "iiyama Corporation PL2783Q 1142971301770" = {
+        # Uni Vertical Monitor 
+        transform.rotation = 90;
       };
     };
     layout = {
